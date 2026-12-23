@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+data/
+outputs/
+checkpoints/
+_ace_step_source/
+*.mp3
+*.wav
+*.flac
+.DS_Store
